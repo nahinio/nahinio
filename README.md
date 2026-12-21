@@ -21,7 +21,7 @@ I'm working toward strong fundamentals, thoughtful systems, and the ability to h
 <!--START_SECTION:waka-->
 
 ```txt
-From: 12 December 2026 - To: 19 December 2026
+From: 13 December 2026 - To: 20 December 2026
 
 Total Time: 1 hr 54 mins
 
