@@ -21,15 +21,15 @@ I'm working toward strong fundamentals, thoughtful systems, and the ability to h
 <!--START_SECTION:waka-->
 
 ```txt
-From: 13 December 2026 - To: 20 December 2026
+From: 14 December 2026 - To: 21 December 2026
 
-Total Time: 1 hr 54 mins
+Total Time: 43 mins
 
-TypeScript   1 hr 6 mins           ██████████████▒░░░░░░░░░░   57.71 %
-CSS          14 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.70 %
-JavaScript   13 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.09 %
-Markdown     7 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.89 %
-JSON         6 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.53 %
+Other        1 hr 38 mins          █████████████████▒░░░░░░░   69.27 %
+TypeScript   21 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   15.26 %
+JavaScript   13 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.73 %
+Markdown     5 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 %
+Python       2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
 ```
 
 <!--END_SECTION:waka-->
